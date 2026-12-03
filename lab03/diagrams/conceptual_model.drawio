@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="lab03-model" name="Концептуальная модель">
+    <mxGraphModel grid="1" page="1" pageWidth="1280" pageHeight="900">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" parent="1" vertex="1" value="Библиотечная система" style="text;html=0;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#172c44;">
+          <mxGeometry x="42" y="22" width="1060" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="subheading" parent="1" vertex="1" value="Концептуальная модель данных" style="text;html=0;align=left;verticalAlign=middle;fontSize=16;fontColor=#405972;">
+          <mxGeometry x="44" y="70" width="1060" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="author" parent="1" vertex="1" value="Автор" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="40" y="132" width="270" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="author-fields" parent="author" vertex="1" value="Идентификатор автора&#10;Имя для каталога" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="authorship" parent="1" vertex="1" value="Авторство" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="410" y="132" width="270" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="authorship-fields" parent="authorship" vertex="1" value="Порядок в списке авторов" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="book" parent="1" vertex="1" value="Издание" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="780" y="132" width="270" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="book-fields" parent="book" vertex="1" value="Идентификатор издания&#10;Название&#10;ISBN (если есть)&#10;Год издания&#10;Раздел каталога" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="reader" parent="1" vertex="1" value="Читатель" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="40" y="385" width="270" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="reader-fields" parent="reader" vertex="1" value="Номер читательского билета&#10;Имя&#10;Контакт&#10;Дата регистрации&#10;Абонемент активен" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="loan" parent="1" vertex="1" value="Выдача" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="410" y="385" width="270" height="134" as="geometry" />
+        </mxCell>
+        <mxCell id="loan-fields" parent="loan" vertex="1" value="Идентификатор выдачи&#10;Дата и время выдачи&#10;Срок возврата&#10;Дата и время фактического возврата" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="copy" parent="1" vertex="1" value="Экземпляр" style="swimlane;horizontal=1;startSize=38;rounded=1;arcSize=10;html=0;fontFamily=Arial;fontSize=17;fontStyle=1;fontColor=#123250;fillColor=#dcecfb;swimlaneFillColor=#ffffff;strokeColor=#5180a7;strokeWidth=1.5;">
+          <mxGeometry x="780" y="385" width="270" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="copy-fields" parent="copy" vertex="1" value="Инвентарный номер&#10;Дата постановки на учёт&#10;Состояние экземпляра" style="text;html=0;align=left;verticalAlign=top;spacingLeft=2;whiteSpace=wrap;fontFamily=Arial;fontSize=14;fontColor=#233d58;resizable=0;connectable=0;">
+          <mxGeometry x="14" y="46" width="242" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-0" parent="1" edge="1" source="author" target="authorship" value="1 — 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=none;startArrow=none;strokeColor=#405972;strokeWidth=1.6;fontColor=#203a54;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.56;entryX=0;entryY=0.72;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-1" parent="1" edge="1" source="authorship" target="book" value="0..N — 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=none;startArrow=none;strokeColor=#405972;strokeWidth=1.6;fontColor=#203a54;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.72;entryX=0;entryY=0.33;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-2" parent="1" edge="1" source="book" target="copy" value="1 — 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=none;startArrow=none;strokeColor=#405972;strokeWidth=1.6;fontColor=#203a54;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;spacing=4;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-3" parent="1" edge="1" source="reader" target="loan" value="1 — 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=none;startArrow=none;strokeColor=#405972;strokeWidth=1.6;fontColor=#203a54;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.55;entryX=0;entryY=0.65;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-4" parent="1" edge="1" source="loan" target="copy" value="0..N — 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;endArrow=none;startArrow=none;strokeColor=#405972;strokeWidth=1.6;fontColor=#203a54;fontSize=14;fontStyle=1;labelBackgroundColor=#ffffff;spacing=4;exitX=1;exitY=0.65;entryX=0;entryY=0.75;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
