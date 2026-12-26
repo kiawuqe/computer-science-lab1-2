@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000"><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#284560"/></marker></defs><rect width="800" height="1000" fill="white"/><g font-family="Arial" font-size="17" text-anchor="middle" fill="#17344c">
+<rect x="140" y="20" rx="30" width="360" height="60" fill="#dcecff" stroke="#275487"/>
+<text x="320" y="56">Старт</text>
+<path d="M320 104l205 46 -205 46 -205 -46Z" fill="#fff1cd" stroke="#996312"/>
+<text x="320" y="156">Карта корректна?</text>
+<path d="M320 80V104" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<rect x="140" y="220" rx="6" width="360" height="60" fill="#dcecff" stroke="#275487"/>
+<text x="320" y="256">S, восток, путь из S, checks = 0</text>
+<path d="M320 196V220" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="205">Да</text>
+<path d="M320 304l205 46 -205 46 -205 -46Z" fill="#fff1cd" stroke="#996312"/>
+<text x="320" y="356">Достигли G?</text>
+<path d="M320 280V304" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<path d="M320 404l205 46 -205 46 -205 -46Z" fill="#fff1cd" stroke="#996312"/>
+<text x="320" y="446">Уже были здесь</text>
+<text x="320" y="467">с тем же направлением?</text>
+<path d="M320 396V404" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="405">Нет</text>
+<rect x="140" y="520" rx="6" width="360" height="60" fill="#dcecff" stroke="#275487"/>
+<text x="320" y="556">Запомнить состояние, начать перебор</text>
+<path d="M320 496V520" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="505">Нет</text>
+<path d="M320 604l205 46 -205 46 -205 -46Z" fill="#fff1cd" stroke="#996312"/>
+<text x="320" y="646">Есть ещё ход</text>
+<text x="320" y="667">для проверки?</text>
+<path d="M320 580V604" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<rect x="140" y="720" rx="6" width="360" height="60" fill="#dcecff" stroke="#275487"/>
+<text x="320" y="746">Направо, прямо, налево, назад</text>
+<text x="320" y="767">Взять очередной ход, checks + 1</text>
+<path d="M320 696V720" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="705">Да</text>
+<path d="M320 804l205 46 -205 46 -205 -46Z" fill="#fff1cd" stroke="#996312"/>
+<text x="320" y="846">Сосед в границах</text>
+<text x="320" y="867">и свободен?</text>
+<path d="M320 780V804" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<rect x="140" y="920" rx="6" width="360" height="60" fill="#dcecff" stroke="#275487"/>
+<text x="320" y="956">Повернуться, шагнуть, записать клетку</text>
+<path d="M320 896V920" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="350" y="905">Да</text>
+<rect x="595" y="126" width="160" height="48" rx="24" fill="#d6f5e9"/><path d="M525 150H595" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="675" y="156">Ошибка входа</text>
+<text x="559" y="140">Нет</text>
+<rect x="595" y="326" width="160" height="48" rx="24" fill="#d6f5e9"/><path d="M525 350H595" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="675" y="356">found</text>
+<text x="559" y="340">Да</text>
+<rect x="595" y="426" width="160" height="48" rx="24" fill="#d6f5e9"/><path d="M525 450H595" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="675" y="456">cycle</text>
+<text x="559" y="440">Да</text>
+<rect x="595" y="626" width="160" height="48" rx="24" fill="#d6f5e9"/><path d="M525 650H595" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="675" y="656">trapped</text>
+<text x="559" y="640">Нет</text>
+<path d="M525 850H560V683H471" fill="none" stroke="#284560" stroke-width="2" marker-end="url(#a)"/><path d="M140 950H54V350H115" fill="none" stroke="#284560" stroke-width="2" marker-end="url(#a)"/>
+<text x="590" y="826">Нет</text>
+</g></svg>
