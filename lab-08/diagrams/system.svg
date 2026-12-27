@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640"><defs><marker id="arrow" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4"><path d="M0 0L8 4L0 8Z" fill="#35536b"/></marker></defs><rect width="1120" height="640" fill="white"/><g font-family="Arial, sans-serif" fill="#18354b">
+<rect x="20" y="8" width="1080" height="54" rx="10" fill="none" stroke="none"/>
+<text x="560.0" y="43.84" text-anchor="middle" font-size="26" font-weight="700">Практикум   /   Потоки данных и границы доверия</text>
+<rect x="315" y="80" width="785" height="505" rx="10" fill="#f0f6fa" stroke="none"/>
+<text x="707.5" y="338.28" text-anchor="middle" font-size="17" font-weight="400"></text>
+<rect x="10" y="86" width="240" height="40" rx="10" fill="none" stroke="none"/>
+<text x="130.0" y="111.78" text-anchor="middle" font-size="17" font-weight="700">Клиент</text>
+<rect x="340" y="86" width="240" height="40" rx="10" fill="none" stroke="none"/>
+<text x="460.0" y="111.78" text-anchor="middle" font-size="17" font-weight="700">Сервер</text>
+<rect x="15" y="144" width="230" height="110" rx="10" fill="#fff3df" stroke="#ca9144"/>
+<text x="130.0" y="182.44" text-anchor="middle" font-size="16" font-weight="400">Студент · своя работа</text>
+<text x="130.0" y="204.44" text-anchor="middle" font-size="16" font-weight="400">Преподаватель · группа</text>
+<text x="130.0" y="226.44" text-anchor="middle" font-size="16" font-weight="400">Администратор · роли</text>
+<rect x="20" y="302" width="220" height="86" rx="10" fill="#fff3df" stroke="#ca9144"/>
+<text x="130.0" y="339.78" text-anchor="middle" font-size="17" font-weight="400">Браузер</text>
+<text x="130.0" y="361.78" text-anchor="middle" font-size="17" font-weight="400">Форма и карточка</text>
+<rect x="373" y="302" width="150" height="86" rx="10" fill="#d9eaff" stroke="#508ac2"/>
+<text x="448.0" y="339.78" text-anchor="middle" font-size="17" font-weight="400">API</text>
+<text x="448.0" y="361.78" text-anchor="middle" font-size="17" font-weight="400">Сессия</text>
+<rect x="635" y="302" width="163" height="86" rx="10" fill="#d9eaff" stroke="#508ac2"/>
+<text x="716.5" y="339.78" text-anchor="middle" font-size="17" font-weight="400">Приложение</text>
+<text x="716.5" y="361.78" text-anchor="middle" font-size="17" font-weight="400">Проверка прав¹</text>
+<rect x="930" y="144" width="154" height="86" rx="10" fill="#dcf4ea" stroke="#45997e"/>
+<text x="1007.0" y="181.44" text-anchor="middle" font-size="16" font-weight="400">База данных</text>
+<text x="1007.0" y="203.44" text-anchor="middle" font-size="16" font-weight="400">Работы, оценки</text>
+<rect x="930" y="302" width="154" height="86" rx="10" fill="#dcf4ea" stroke="#45997e"/>
+<text x="1007.0" y="339.44" text-anchor="middle" font-size="16" font-weight="400">Файлы</text>
+<text x="1007.0" y="361.44" text-anchor="middle" font-size="16" font-weight="400">Вложения</text>
+<rect x="930" y="460" width="154" height="86" rx="10" fill="#dcf4ea" stroke="#45997e"/>
+<text x="1007.0" y="497.44" text-anchor="middle" font-size="16" font-weight="400">Журнал</text>
+<text x="1007.0" y="519.44" text-anchor="middle" font-size="16" font-weight="400">События</text>
+<rect x="168" y="488" width="263" height="58" rx="10" fill="#ffedef" stroke="#b34055"/>
+<text x="299.5" y="511.44000000000005" text-anchor="middle" font-size="16" font-weight="400">Граница доверия</text>
+<text x="299.5" y="533.44" text-anchor="middle" font-size="16" font-weight="400">Ввод требует проверки</text>
+<rect x="5" y="590" width="1110" height="44" rx="10" fill="none" stroke="none"/>
+<text x="560.0" y="617.44" text-anchor="middle" font-size="16" font-weight="400">¹ Место, где требуется решение о доступе. В E2.2 оно пропущено, в E2.3 проверяется только роль.</text>
+<path d="M296 80V488" stroke="#b34055" stroke-dasharray="6 6" stroke-width="2"/>
+<path d="M130 254L130 302" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="130.0" y="282" text-anchor="middle" font-size="15">действие</text>
+<path d="M240 325L373 325" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="306.5" y="315" text-anchor="middle" font-size="15">HTTPS · ввод</text>
+<path d="M373 369L240 369" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="306.5" y="390" text-anchor="middle" font-size="15">ответ</text>
+<path d="M523 325L635 325" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="579.0" y="314" text-anchor="middle" font-size="15">ID, поля</text>
+<path d="M635 369L523 369" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="579.0" y="391" text-anchor="middle" font-size="15">результат</text>
+<path d="M798 326L930 187" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="864.0" y="235" text-anchor="middle" font-size="15">запрос</text>
+<path d="M930 216L798 352" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="864.0" y="303" text-anchor="middle" font-size="15">записи</text>
+<path d="M798 361L930 361" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="864.0" y="352" text-anchor="middle" font-size="15">загрузка</text>
+<path d="M930 385L798 385" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="864.0" y="406" text-anchor="middle" font-size="15">файл</text>
+<path d="M798 388L930 503" stroke="#35536b" stroke-width="2" marker-end="url(#arrow)"/><text x="864.0" y="474" text-anchor="middle" font-size="15">событие</text>
+</g></svg>
